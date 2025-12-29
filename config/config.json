@@ -1,0 +1,5 @@
+{
+  "base_url": "https://www.shufersal.co.il/online/",
+  "ui_timeout_ms": 10000,
+  "navigation_timeout_ms": 30000
+}
